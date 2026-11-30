@@ -1,0 +1,29 @@
+MCK RAINBOW KICK ENGINE - SIMPELSTE MANIER (geen programma's installeren)
+=========================================================================
+Een kant-en-klare plugin kan ik niet maken zonder Windows-compiler. Daarom bouwt
+een gratis online Windows-computer (GitHub) hem voor je. Je doet dit EENMALIG.
+
+A. PLUGIN LATEN BOUWEN (ca. 15 minuten, gratis)
+ 1. Maak een gratis account op https://github.com (Sign up).
+ 2. Klik rechtsboven op +  ->  "New repository". Naam: mck-kick. Kies "Public". Klik "Create repository".
+ 3. Pak deze zip uit. Klik op de pagina op "uploading an existing file".
+ 4. Sleep ALLE bestanden en mappen UIT de uitgepakte map MCK_RainbowKickEngine
+    (dus CMakeLists.txt, Source, .github, enz.) in het browservenster.
+    Let op: sleep de INHOUD van de map, niet de map zelf.
+    (Zie je .github niet in de lijst? Zet in Verkenner "Verborgen items" aan en sleep opnieuw.)
+ 5. Klik onderaan op "Commit changes".
+ 6. Klik bovenaan op het tabblad "Actions". Klik eventueel op "I understand my workflows, enable them".
+    Je ziet "Build VST3" draaien (oranje bolletje). Wacht tot het GROEN is (10-15 min).
+    Rood = fout: klik erop, kopieer de eerste regel met "error" en stuur hem naar mij.
+ 7. Klik op de groene run. Onderaan bij "Artifacts" klik je op  MCK_RAINBOW_KICK_ENGINE_VST3  (download).
+
+B. PLUGIN IN FL STUDIO ZETTEN
+ 8. Pak de gedownloade zip uit. Je krijgt een map met de naam  "MCK RAINBOW KICK ENGINE.vst3".
+ 9. Kopieer die HELE map naar:  C:\Program Files\Common Files\VST3
+    (Windows vraagt om toestemming: klik "Doorgaan".)
+10. Open FL Studio -> Options -> Manage plugins -> "Find installed plugins".
+11. Klik in het Channel Rack op + en kies  MCK RAINBOW KICK ENGINE.
+12. Speel noten met je MIDI-keyboard of in de Piano Roll. Opslaan: knop SAVE rechtsboven.
+
+Meer uitleg over het geluid: INSTALL_GUIDE.txt (Engels).
+Let op: de plugin is nog nooit gecompileerd. Krijg je een rode build, stuur mij de foutregel.
